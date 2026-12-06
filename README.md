@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Brithika 👋</h1>
+<p align="center">Embedded Software Engineer | Chennai, India</p>
 
-<!--
-**Brithika-sivakumar/Brithika-sivakumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+B.E. in Electronics and Communication Engineering, currently doing an Advanced Diploma in Embedded Software Engineering. I enjoy building systems where code drives real hardware, and I'm comfortable with hardware debugging.
 
-Here are some ideas to get you started:
+## Skills
+| Area | Skills |
+|---|---|
+| Microcontrollers | STM32 (Blue Pill), ESP32 , Arduino UNO |
+| Languages | Embedded C, C |
+| RTOS | FreeRTOS |
+| Protocols | UART, SPI, I2C, CAN |
+| Tools | STM32CubeIDE, Git, PulseView (Logic Analyzer) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project | Stack | 
+|---|---|
+| Motor Fault Detection | STM32 Blue Pill, FreeRTOS, ESP32, ThingSpeak |
+
+## Currently learning
+- CAN protocol and RTOS design
+- IOT
+
+## Open to
+Embedded Software Engineer roles (Chennai / India)
+
+## Contact
+Email: brithikasivakumar0507@gmail.com
