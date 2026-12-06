@@ -14,9 +14,9 @@ B.E. in Electronics and Communication Engineering, currently doing an Advanced D
 | Tools | STM32CubeIDE, Git, PulseView (Logic Analyzer) |
 
 ## Projects
-| Project | Stack | 
-|---|---|
-| Motor Fault Detection | STM32 Blue Pill, FreeRTOS, ESP32, ThingSpeak |
+| Project | Stack | Link
+|---|---|---|
+| Motor Fault Detection & Protection System | STM32 Blue Pill, FreeRTOS, ESP32, ThingSpeak | https://github.com/Brithika-sivakumar/motor-fault-protection-system
 
 ## Currently learning
 - CAN protocol and RTOS design
